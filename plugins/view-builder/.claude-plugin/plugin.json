@@ -1,0 +1,9 @@
+{
+  "name": "view-builder",
+  "description": "Build calibrated, multi-lens, uncertainty-adjusted views on any topic via first-principles lens enumeration, a persistent lens library, and parallel per-lens research agents.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ahmad Zaidi",
+    "url": "https://github.com/ahmadzaidi12"
+  }
+}

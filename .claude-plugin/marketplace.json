@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "view-builder-skill",
+  "description": "A Claude Code marketplace hosting the view-builder skill — an exhaustive, multi-lens, parallel-research workflow for building opinionated, uncertainty-honest views on any topic.",
+  "owner": {
+    "name": "Ahmad Zaidi",
+    "url": "https://github.com/ahmadzaidi12"
+  },
+  "plugins": [
+    {
+      "name": "view-builder",
+      "description": "Build calibrated, multi-lens, uncertainty-adjusted views on any topic via first-principles lens enumeration, a persistent lens library, and parallel per-lens research agents.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahmad Zaidi",
+        "url": "https://github.com/ahmadzaidi12"
+      },
+      "source": "./plugins/view-builder",
+      "category": "research",
+      "strict": false
+    }
+  ]
+}
